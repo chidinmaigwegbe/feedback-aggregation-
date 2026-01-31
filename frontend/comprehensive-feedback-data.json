@@ -1,0 +1,247 @@
+[
+  {
+    "user_name": "Sarah Chen",
+    "user_email": "sarah.chen@techcorp.com",
+    "feedback_text": "The new dashboard is incredibly slow. Takes over 10 seconds to load the analytics page. This is making it impossible to use during client meetings.",
+    "category": "performance",
+    "created_at": "2026-01-15T09:23:45Z"
+  },
+  {
+    "user_name": "Marcus Rodriguez",
+    "user_email": "m.rodriguez@startup.io",
+    "feedback_text": "Love the real-time collaboration features! Our team can finally work together seamlessly. Best update in months.",
+    "category": "feature",
+    "created_at": "2026-01-15T10:45:12Z"
+  },
+  {
+    "user_name": "Emily Watson",
+    "user_email": "emily.w@designstudio.com",
+    "feedback_text": "The export button is hidden behind three menu clicks. Why isn't it on the main toolbar? This wastes so much time.",
+    "category": "ux",
+    "created_at": "2026-01-16T14:30:22Z"
+  },
+  {
+    "user_name": "James Park",
+    "user_email": "jpark@enterprise.com",
+    "feedback_text": "Critical bug: Data gets corrupted when uploading CSV files larger than 5MB. Lost hours of work because of this.",
+    "category": "bug",
+    "created_at": "2026-01-16T16:15:33Z"
+  },
+  {
+    "user_name": "Lisa Thompson",
+    "user_email": "lisa.t@agency.co",
+    "feedback_text": "Documentation for the API endpoints is completely outdated. Half the examples don't even work anymore. Please update!",
+    "category": "docs",
+    "created_at": "2026-01-17T08:12:44Z"
+  },
+  {
+    "user_name": "David Kim",
+    "user_email": "david.kim@retailchain.com",
+    "feedback_text": "The new filtering system is amazing! Saved me hours of manual data sorting. Great job on this feature.",
+    "category": "feature",
+    "created_at": "2026-01-17T11:20:15Z"
+  },
+  {
+    "user_name": "Rachel Green",
+    "user_email": "r.green@consulting.biz",
+    "feedback_text": "Mobile app crashes every time I try to attach files. Happens on both iOS and Android. Makes the app unusable on the go.",
+    "category": "bug",
+    "created_at": "2026-01-18T09:45:28Z"
+  },
+  {
+    "user_name": "Tom Anderson",
+    "user_email": "tom.a@saascompany.com",
+    "feedback_text": "Search results are lightning fast now! Whatever optimization you did, it's working perfectly. Thank you!",
+    "category": "performance",
+    "created_at": "2026-01-18T13:55:41Z"
+  },
+  {
+    "user_name": "Nina Patel",
+    "user_email": "nina.patel@healthcare.org",
+    "feedback_text": "The color scheme is really hard to read for people with visual impairments. Could you add a high contrast mode?",
+    "category": "ux",
+    "created_at": "2026-01-19T10:30:52Z"
+  },
+  {
+    "user_name": "Chris Taylor",
+    "user_email": "c.taylor@finance.com",
+    "feedback_text": "Integration with Salesforce would be a game changer for us. Any plans to add this?",
+    "category": "feature",
+    "created_at": "2026-01-19T15:40:03Z"
+  },
+  {
+    "user_name": "Amanda Foster",
+    "user_email": "amanda.f@marketing.io",
+    "feedback_text": "Getting timeout errors constantly when trying to save large reports. This is blocking our entire workflow.",
+    "category": "bug",
+    "created_at": "2026-01-20T09:15:14Z"
+  },
+  {
+    "user_name": "Robert Chang",
+    "user_email": "r.chang@logistics.com",
+    "feedback_text": "The onboarding tutorial is perfect! New team members get up to speed in minutes instead of days. Well done.",
+    "category": "docs",
+    "created_at": "2026-01-20T11:25:25Z"
+  },
+  {
+    "user_name": "Jessica Martinez",
+    "user_email": "j.martinez@education.edu",
+    "feedback_text": "Drag and drop doesn't work in Firefox. Have to use Chrome which is frustrating since our school uses Firefox.",
+    "category": "bug",
+    "created_at": "2026-01-21T08:35:36Z"
+  },
+  {
+    "user_name": "Michael Brown",
+    "user_email": "m.brown@media.net",
+    "feedback_text": "Loading times have improved dramatically! Pages that took 30 seconds now load in under 3. Fantastic work!",
+    "category": "performance",
+    "created_at": "2026-01-21T14:50:47Z"
+  },
+  {
+    "user_name": "Laura Wilson",
+    "user_email": "laura.w@nonprofit.org",
+    "feedback_text": "The navigation menu is confusing. Took me 20 minutes to find the settings page. Needs better organization.",
+    "category": "ux",
+    "created_at": "2026-01-22T09:05:58Z"
+  },
+  {
+    "user_name": "Kevin Lee",
+    "user_email": "kevin.lee@tech.startup",
+    "feedback_text": "Bulk editing feature is exactly what we needed! Can update hundreds of records in seconds. Major productivity boost.",
+    "category": "feature",
+    "created_at": "2026-01-22T16:20:09Z"
+  },
+  {
+    "user_name": "Sophie Turner",
+    "user_email": "sophie.t@creative.agency",
+    "feedback_text": "The API reference is incomplete. Missing parameters for several critical endpoints. Hard to integrate without complete docs.",
+    "category": "docs",
+    "created_at": "2026-01-23T10:35:20Z"
+  },
+  {
+    "user_name": "Daniel White",
+    "user_email": "d.white@manufacturing.com",
+    "feedback_text": "Data export fails silently with no error message. Spent hours trying to figure out what was wrong.",
+    "category": "bug",
+    "created_at": "2026-01-23T13:45:31Z"
+  },
+  {
+    "user_name": "Olivia Harris",
+    "user_email": "olivia.h@ecommerce.shop",
+    "feedback_text": "Dashboard loads instantly now! The performance improvements are incredible. Night and day difference.",
+    "category": "performance",
+    "created_at": "2026-01-24T09:55:42Z"
+  },
+  {
+    "user_name": "Ryan Mitchell",
+    "user_email": "ryan.m@consulting.firm",
+    "feedback_text": "Please add keyboard shortcuts for common actions. Having to click through menus constantly is tedious.",
+    "category": "ux",
+    "created_at": "2026-01-24T15:10:53Z"
+  },
+  {
+    "user_name": "Isabella Garcia",
+    "user_email": "isabella.g@realestate.com",
+    "feedback_text": "The new map visualization is stunning! Clients are impressed every time I show it. Great addition to the platform.",
+    "category": "feature",
+    "created_at": "2026-01-25T11:25:04Z"
+  },
+  {
+    "user_name": "Nathan Scott",
+    "user_email": "n.scott@legal.services",
+    "feedback_text": "Authentication keeps timing out after 10 minutes. Have to log in repeatedly throughout the day. Very disruptive.",
+    "category": "bug",
+    "created_at": "2026-01-25T14:40:15Z"
+  },
+  {
+    "user_name": "Grace Cooper",
+    "user_email": "grace.c@hospitality.hotel",
+    "feedback_text": "Tutorial videos are outdated and show old interface. New users are getting confused by the mismatch.",
+    "category": "docs",
+    "created_at": "2026-01-26T08:50:26Z"
+  },
+  {
+    "user_name": "Brandon Reed",
+    "user_email": "b.reed@automotive.dealer",
+    "feedback_text": "Reports now generate in seconds instead of minutes. This has transformed how we work. Excellent optimization!",
+    "category": "performance",
+    "created_at": "2026-01-26T12:05:37Z"
+  },
+  {
+    "user_name": "Victoria Bell",
+    "user_email": "victoria.b@fashion.brand",
+    "feedback_text": "The form validation is too strict. Won't accept valid international phone numbers. Blocking legitimate users.",
+    "category": "ux",
+    "created_at": "2026-01-27T09:20:48Z"
+  },
+  {
+    "user_name": "Jordan Hayes",
+    "user_email": "jordan.h@insurance.co",
+    "feedback_text": "Custom workflows are a fantastic addition! Finally can automate our repetitive tasks. Massive time saver.",
+    "category": "feature",
+    "created_at": "2026-01-27T16:35:59Z"
+  },
+  {
+    "user_name": "Maya Flores",
+    "user_email": "maya.f@publishing.house",
+    "feedback_text": "Notification emails are broken. Not receiving any alerts even though settings are correct. Missing important updates.",
+    "category": "bug",
+    "created_at": "2026-01-28T10:45:10Z"
+  },
+  {
+    "user_name": "Eric Powell",
+    "user_email": "eric.p@sports.league",
+    "feedback_text": "Getting started guide is excellent! Clear, concise, and covers everything a new user needs. Best docs I've seen.",
+    "category": "docs",
+    "created_at": "2026-01-28T13:55:21Z"
+  },
+  {
+    "user_name": "Chloe Adams",
+    "user_email": "chloe.a@architecture.firm",
+    "feedback_text": "File uploads are so much faster now! 100MB files upload in seconds. Whatever you changed, keep it up!",
+    "category": "performance",
+    "created_at": "2026-01-29T09:10:32Z"
+  },
+  {
+    "user_name": "Tyler Morgan",
+    "user_email": "tyler.m@transportation.co",
+    "feedback_text": "The mobile interface is cramped and hard to navigate. Needs a complete redesign for smaller screens.",
+    "category": "ux",
+    "created_at": "2026-01-29T15:25:43Z"
+  },
+  {
+    "user_name": "Hannah Price",
+    "user_email": "hannah.p@charity.org",
+    "feedback_text": "Calendar integration with Google and Outlook is perfect! No more double-booking meetings. This is brilliant.",
+    "category": "feature",
+    "created_at": "2026-01-30T11:40:54Z"
+  },
+  {
+    "user_name": "Austin Rivera",
+    "user_email": "austin.r@software.dev",
+    "feedback_text": "Password reset link expired before email even arrived. Took 3 attempts to reset. Very frustrating experience.",
+    "category": "bug",
+    "created_at": "2026-01-30T14:50:05Z"
+  },
+  {
+    "user_name": "Zoe Collins",
+    "user_email": "zoe.c@photography.studio",
+    "feedback_text": "FAQ section is really helpful and comprehensive. Answered all my questions before I needed to contact support.",
+    "category": "docs",
+    "created_at": "2026-01-31T08:05:16Z"
+  },
+  {
+    "user_name": "Justin Hughes",
+    "user_email": "justin.h@gaming.company",
+    "feedback_text": "System performance degrades after a few hours of use. Have to refresh the page constantly. Memory leak maybe?",
+    "category": "performance",
+    "created_at": "2026-01-31T12:20:27Z"
+  },
+  {
+    "user_name": "Megan Stewart",
+    "user_email": "megan.s@wellness.center",
+    "feedback_text": "The contrast between text and background is too low. Straining my eyes after extended use. Please improve accessibility.",
+    "category": "ux",
+    "created_at": "2026-01-31T16:35:38Z"
+  }
+]

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Aggregation Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="layout-wrapper">
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="container">
+                <!-- Header -->
+                <header class="header">
+                    <div>
+                        <h1>Feedback Analytics</h1>
+                        <p class="subtitle">AI-powered sentiment analysis at the edge</p>
+                    </div>
+                    <button id="chatToggle" class="chat-toggle-btn" title="Toggle AI Assistant">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                    </button>
+                </header>
+
+                <!-- Upload Section -->
+                <section class="upload-section">
+                    <div class="upload-content">
+                        <div class="upload-zone" id="uploadZone">
+                            <div class="upload-icon">
+                                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+                                </svg>
+                            </div>
+                            <p class="upload-text">Upload JSON feedback data</p>
+                            <p class="upload-hint">Drop file or click to browse</p>
+                            <input type="file" id="fileInput" accept=".json" hidden>
+                        </div>
+                        <div class="upload-actions">
+                            <button id="loadSampleData" class="btn-sample">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                                </svg>
+                                Load Sample Data
+                            </button>
+                        </div>
+                    </div>
+                    <div class="upload-status" id="uploadStatus" style="display: none;"></div>
+                </section>
+
+        <!-- Stats Cards -->
+        <section class="stats-section" id="statsSection">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">💬</div>
+                    <div class="stat-content">
+                        <div class="stat-label">Total Feedback</div>
+                        <div class="stat-value" id="totalFeedback">0</div>
+                    </div>
+                </div>
+                <div class="stat-card positive">
+                    <div class="stat-icon">😊</div>
+                    <div class="stat-content">
+                        <div class="stat-label">Positive</div>
+                        <div class="stat-value" id="positiveFeedback">0</div>
+                    </div>
+                </div>
+                <div class="stat-card negative">
+                    <div class="stat-icon">😞</div>
+                    <div class="stat-content">
+                        <div class="stat-label">Negative</div>
+                        <div class="stat-value" id="negativeFeedback">0</div>
+                    </div>
+                </div>
+                <div class="stat-card neutral">
+                    <div class="stat-icon">😐</div>
+                    <div class="stat-content">
+                        <div class="stat-label">Neutral</div>
+                        <div class="stat-value" id="neutralFeedback">0</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-section" id="chartsSection">
+            <div class="charts-grid">
+                <div class="chart-card card">
+                    <h3>Sentiment Distribution</h3>
+                    <canvas id="sentimentChart"></canvas>
+                </div>
+                <div class="chart-card card">
+                    <h3>Category Breakdown</h3>
+                    <canvas id="categoryChart"></canvas>
+                </div>
+            </div>
+            <div class="chart-card card full-width">
+                <h3>Feedback Over Time</h3>
+                <canvas id="timelineChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Filters -->
+        <section class="filters-section" id="filtersSection">
+            <div class="filters card">
+                <h3>Filters</h3>
+                <div class="filter-controls">
+                    <select id="sentimentFilter" class="filter-select">
+                        <option value="">Sentiment</option>
+                        <option value="positive">Positive</option>
+                        <option value="negative">Negative</option>
+                        <option value="neutral">Neutral</option>
+                    </select>
+                    <select id="categoryFilter" class="filter-select">
+                        <option value="">Category</option>
+                        <option value="bug">Bug</option>
+                        <option value="feature">Feature</option>
+                        <option value="ux">UX</option>
+                        <option value="performance">Performance</option>
+                        <option value="docs">Docs</option>
+                    </select>
+                    <button id="clearFilters" class="btn-secondary">Clear</button>
+                    <button id="refreshData" class="btn-primary">Refresh</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feedback Table -->
+        <section class="feedback-section" id="feedbackSection">
+            <div class="card">
+                <h3>Feedback Data</h3>
+                <div class="table-container">
+                    <table class="feedback-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>User</th>
+                                <th>Feedback</th>
+                                <th>Sentiment</th>
+                                <th>Category</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="feedbackTableBody">
+                            <tr>
+                                <td colspan="6" class="empty-state">No data available</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+                <!-- Footer -->
+                <footer class="footer">
+                    <p>Cloudflare Workers • D1 • Workers AI</p>
+                </footer>
+            </div>
+        </div>
+
+        <!-- Chat Sidebar -->
+        <aside class="chat-sidebar" id="chatSection">
+            <div class="chat-sidebar-header">
+                <div>
+                    <h2>Data Query</h2>
+                    <p class="chat-subtitle">AI-powered analysis</p>
+                </div>
+                <button id="chatClose" class="chat-close-btn" title="Close">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="chat-messages" id="chatMessages"></div>
+            <div class="chat-input-container">
+                <input
+                    type="text"
+                    id="chatInput"
+                    placeholder="Ask about your feedback data..."
+                    class="chat-input"
+                />
+                <button id="chatSend" class="chat-send-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                    </svg>
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

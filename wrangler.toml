@@ -1,0 +1,17 @@
+name = "feedback-aggregation"
+main = "src/index.ts"
+compatibility_date = "2025-01-31"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "feedback-db"
+database_id = "36b28394-fd31-4c0e-916a-83cce0df8af0"
+
+# Workers AI binding
+[ai]
+binding = "AI"
+
+# Development settings
+[dev]
+port = 8787
